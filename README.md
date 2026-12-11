@@ -49,6 +49,4 @@ jupyter notebook energy_forecasting_sarima_vs_lightgbm.ipynb
 - SARIMA orders were set by hand; a search over (p, d, q)(P, D, Q) with `pmdarima` could improve it.
 - A single train/test split is used; rolling-origin cross-validation would give more reliable error estimates.
 
-## Team
 
-Bilal Shahid, Sathwik Pannati, Joel Kuriyen Elias and Enock Zaake.
